@@ -1,0 +1,4 @@
+polars
+duckdb
+dbt-core
+dbt-duckdb

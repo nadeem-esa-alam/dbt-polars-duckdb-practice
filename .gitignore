@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+.venv/
+.venv*/
+*.pyc
+
+# dbt / DuckDB
+dbt/warehouse.duckdb
+target/
+logs/
+.dbt/
+.user.yml
+
+# OS/editor
+.DS_Store
+.idea/
+
+# IDE
+.vscode/
