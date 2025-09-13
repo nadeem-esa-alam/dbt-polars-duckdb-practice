@@ -1,0 +1,8 @@
+event_ts,event_date,event_hour,customer_id,page,utm_source,event
+2025-03-01,2025-03-01,9,1,/landing,google,page_view
+2025-03-01,2025-03-01,9,1,/product/math-101,google,page_view
+2025-03-01,2025-03-01,9,1,/cart,google,add_to_cart
+2025-03-01,2025-03-01,9,1,/checkout,google,checkout
+2025-03-02,2025-03-02,10,2,/landing,newsletter,page_view
+2025-03-02,2025-03-02,10,2,/product/math-101,newsletter,page_view
+2025-03-02,2025-03-02,10,2,/checkout,newsletter,checkout

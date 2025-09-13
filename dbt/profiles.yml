@@ -1,0 +1,7 @@
+twinkl_project:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: warehouse.duckdb   # local file dbt/DuckDB will create
+      threads: 4

@@ -1,0 +1,25 @@
+version: 2
+
+models:
+  - name: stg_web_events
+    columns:
+      - name: event_ts
+        tests: [not_null]
+      - name: customer_id
+        tests: [not_null]
+#      - name: event
+#        macros:
+#          - accepted_values:
+#              values: ['page_view', 'add_to_cart', 'checkout']
+#     cool way to reuse tests - use macros!
+      - name: event
+        tests:
+          - accepted_event_values:
+              values: ['page_view', 'add_to_cart', 'checkout']
+
+      - name: daily_events
+        columns:
+          - name: date
+            tests: [not_null]
+          - name: events
+            tests: [not null]
