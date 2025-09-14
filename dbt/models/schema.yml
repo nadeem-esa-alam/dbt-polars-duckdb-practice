@@ -2,10 +2,13 @@ version: 2
 
 models:
   - name: stg_web_events
+    description: "Cleaned web events staged from the seeded CSV"
     columns:
       - name: event_ts
+        description: "Event timestamp (local timezone)"
         tests: [not_null]
       - name: customer_id
+        description: "Customer/user identifier"
         tests: [not_null]
 #      - name: event
 #        macros:
@@ -13,13 +16,17 @@ models:
 #              values: ['page_view', 'add_to_cart', 'checkout']
 #     cool way to reuse tests - use macros!
       - name: event
+        description: "Event type - only allowing specific values"
         tests:
           - accepted_event_values:
               values: ['page_view', 'add_to_cart', 'checkout']
 
       - name: daily_events
+        description: "Daily events rollups by date and utm_source with total events & check"
         columns:
           - name: date
+            description: "Event Date"
             tests: [not_null]
           - name: events
+            description: "Name of the event"
             tests: [not null]

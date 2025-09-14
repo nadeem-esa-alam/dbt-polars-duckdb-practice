@@ -1,7 +1,15 @@
-name: twinkl_project
+# dbt/dbt_project.yml
+name: dbt_polars_duckdb_practice
 version: 1.0.0
 config-version: 2
-profile: twinkl_project
+
+profile: duckdb #makes more sense to name this differently and also tells dbt which profile to use in this case im connecting to duckdb so lets call it that
 
 model-paths: ["models"]
 seed-paths: ["seeds"]
+macro-paths: ["macros"]
+test-paths: ["tests"]
+snapshot-paths: ["snapshots"]
+analysis-paths: ["analyses"]
+target-path: "target"
+log-path: "logs"

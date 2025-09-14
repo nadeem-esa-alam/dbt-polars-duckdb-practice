@@ -10,9 +10,8 @@ df = pl.read_csv(RAW) # read into memory
 
 #cant use the latest polars will have to do the following
 parsed = (
-    pl.col("event_ts")
-      .str.strptime(pl.Datetime, format="%Y-%m-%dT%H:%M:%SZ", strict=False)
-      # .dt.replace_time_zone("UTC")   # if you want tz metadata
+      pl.col("event_ts").str.strptime(pl.Datetime, format="%Y-%m-%dT%H:%M:%SZ", strict=False)
+      .dt.replace_time_zone("UTC")   # if you want tz metadata
       # .dt.cast_time_unit("ms")       # if you want ms precision
 )
 
@@ -31,7 +30,7 @@ df = (
         ]
     )
     .select([
-        pl.col("event_ts_dt").dt.date().alias("event_ts"),
+        pl.col("event_ts_dt").alias("event_ts"),
         "event_date",
         "event_hour",
         pl.col("customer_id").cast(pl.Int64),
