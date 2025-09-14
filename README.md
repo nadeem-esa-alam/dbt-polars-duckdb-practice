@@ -5,7 +5,7 @@ This repo demonstrates ingesting raw web event data with Polars, seeding into Du
 ## Lineage
 
 Here’s the lineage graph for the pipeline:
-![dbt lineage](docs/lineage.png)
+![lineage.png](Docs/lineage.png)
 
 - **web_Events_clean**: seed data (cleaned /RAW/web_Events_raw.csv from Polars)
 - **stg_web_events**: staging model (normalisation + parsing)
